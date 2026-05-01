@@ -1,0 +1,11 @@
+customer_id,name,region,total_spend,churned
+1.0,John Doe,North America,3450.0,True
+8.0,Fiona Green,Europe,3400.0,False
+6.0,Diana Prince,Asia,3050.0,True
+3.0,Bob Johnson,Asia,2900.0,True
+4.0,Alice Williams,North America,2650.0,True
+7.0,Edward Norton,North America,2600.0,False
+30.0,Bill Gates,Asia,2200.0,True
+9.0,George Miller,Asia,2150.0,True
+27.0,Yoda Master,Asia,2100.0,True
+5.0,Charlie Brown,Europe,2000.0,True

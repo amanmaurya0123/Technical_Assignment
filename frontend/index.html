@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Analytics Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Data Analytics Dashboard</h1>
+            <div class="status-indicator" id="status">
+                <span class="status-dot"></span>
+                <span class="status-text">Loading...</span>
+            </div>
+        </header>
+
+        <main>
+            <!-- Summary Cards -->
+            <section class="summary-cards" id="summaryCards">
+                <div class="card">
+                    <h3>Total Revenue</h3>
+                    <div class="metric-value" id="totalRevenue">$0</div>
+                </div>
+                <div class="card">
+                    <h3>Total Orders</h3>
+                    <div class="metric-value" id="totalOrders">0</div>
+                </div>
+                <div class="card">
+                    <h3>Customers</h3>
+                    <div class="metric-value" id="totalCustomers">0</div>
+                </div>
+                <div class="card">
+                    <h3>Categories</h3>
+                    <div class="metric-value" id="totalCategories">0</div>
+                </div>
+            </section>
+
+            <!-- Revenue Chart -->
+            <section class="chart-section">
+                <div class="chart-header">
+                    <h2>Monthly Revenue Trend</h2>
+                    <div class="chart-controls">
+                        <select id="revenueFilter">
+                            <option value="all">All Time</option>
+                            <option value="2023">2023</option>
+                            <option value="2024">2024</option>
+                            <option value="2025">2025</option>
+                            <option value="2026">2026</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="chart-container">
+                    <canvas id="revenueChart"></canvas>
+                </div>
+            </section>
+
+            <div class="two-column">
+                <!-- Top Customers Table -->
+                <section class="table-section">
+                    <div class="table-header">
+                        <h2>Top Customers</h2>
+                        <input type="text" id="customerSearch" placeholder="Search customers...">
+                    </div>
+                    <div class="table-container">
+                        <table id="customersTable">
+                            <thead>
+                                <tr>
+                                    <th data-sort="name">Name</th>
+                                    <th data-sort="region">Region</th>
+                                    <th data-sort="total_spend">Total Spend</th>
+                                    <th data-sort="churned">Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="customersTableBody">
+                                <tr><td colspan="4" class="loading">Loading...</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Category Performance -->
+                <section class="chart-section">
+                    <h2>Category Performance</h2>
+                    <div class="chart-container">
+                        <canvas id="categoryChart"></canvas>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Regional Analysis -->
+            <section class="table-section">
+                <h2>Regional Analysis</h2>
+                <div class="table-container">
+                    <table id="regionsTable">
+                        <thead>
+                            <tr>
+                                <th>Region</th>
+                                <th>Customers</th>
+                                <th>Orders</th>
+                                <th>Total Revenue</th>
+                                <th>Avg Revenue/Customer</th>
+                            </tr>
+                        </thead>
+                        <tbody id="regionsTableBody">
+                            <tr><td colspan="5" class="loading">Loading...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Data Analytics Dashboard</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+customer_id,name,email,signup_date,region
+1,John Doe,john.doe@email.com,2023-01-15,North America
+2,Jane Smith,jane.smith@gmail.com,2023-02-20,Europe
+3,Bob Johnson,bob.johnson@yahoo.com,2023-03-10,Asia
+4,Alice Williams,alice.williams@outlook.com,2023-04-05,North America
+5,Charlie Brown,charlie.brown@company.com,2023-05-12,Europe
+6,Diana Prince,diana.prince@email.com,2023-06-18,Asia
+7,Edward Norton,edward.norton@domain.com,2023-07-22,North America
+8,Fiona Green,fiona.green@email.com,2023-08-30,Europe
+9,George Miller,george.miller@company.org,2023-09-14,Asia
+10,Helen Troy,helen.troy@outlook.com,2023-10-25,North America
+1,John Doe,john.doe@email.com,2023-11-01,North America
+11,Ivan Drago,ivan.drago@email.com,2023-12-05,Europe
+12,Julia Roberts,julia.roberts@company.com,2024-01-10,Asia
+13,Kevin Costner,kevin.costner@domain.com,2024-02-15,North America
+14,Linda Hamilton,linda.hamilton@email.com,2024-03-20,Europe
+15,Mark Wahlberg,mark.wahlberg@outlook.com,2024-04-25,Asia
+16,Nancy Pelosi,nancy.pelosi@company.com,2024-05-30,North America
+17,Oprah Winfrey,oprah.winfrey@email.com,2024-06-14,Europe
+18,Paul Rudd,paul.rudd@domain.com,2024-07-18,Asia
+19,Queen Elizabeth,queen.elizabeth@outlook.com,2024-08-22,North America
+20,Rocky Balboa,rocky.balboa@company.com,2024-09-26,Europe
+21,Steve Jobs,steve.jobs@email.com,2024-10-31,Asia
+22,Tony Stark,tony.stark@company.com,2024-11-15,North America
+23,Ursula Burns,ursula.burns@domain.com,2024-12-20,Europe
+24,Victoria Beckham,victoria.beckham@outlook.com,2025-01-25,Asia
+25,Walter White,walter.white@email.com,2025-02-28,North America
+26,Xavier Woods,xavier.woods@company.com,2025-03-15,Europe
+27,Yoda Master,yoda.master@domain.com,2025-04-20,Asia
+28,Zorro,zorro@outlook.com,2025-05-25,North America
+29,Anna Smith,invalid-email,2025-06-30,Europe
+30,Bill Gates,bill.gates@company.com,2025-07-14,Asia

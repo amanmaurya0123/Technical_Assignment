@@ -1,0 +1,4 @@
+region,customer_count,order_count,total_revenue,avg_revenue_per_customer
+Asia,10,12,21400.0,2140.0
+North America,10,14,16950.0,1695.0
+Europe,10,13,13600.0,1360.0
